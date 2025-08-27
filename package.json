@@ -1,0 +1,23 @@
+{
+  "name": "badminton-app",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://noe-bad.github.io/badminton-app",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@supabase/supabase-js": "^2.43.0"
+  },
+  "devDependencies": {
+    "vite": "^5.3.1",
+    "@vitejs/plugin-react": "^4.2.1",
+    "gh-pages": "^5.0.0"
+  }
+}
